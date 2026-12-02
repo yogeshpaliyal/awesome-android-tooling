@@ -1,0 +1,13 @@
+{
+  "name": "Solo Play",
+  "description": "Create and manage isolated Android emulator profiles with Google Play on Windows and macOS, without Android Studio or Java.",
+  "link": "https://github.com/kali23041/solo-play",
+  "authorName": "Kartik Sabale",
+  "authorLink": "https://github.com/kali23041",
+  "tags": [
+    "emulator",
+    "virtual-device",
+    "testing",
+    "automation"
+  ]
+}
