@@ -1,0 +1,11 @@
+{
+  "name": "GPS Emulator",
+  "description": "Set a fixed test location on an Android device by entering coordinates or picking a map point. Save bookmarks locally and stop the session from its notification. Requires selecting GPS Emulator as the mock location app in Android Developer options.",
+  "link": "https://kapapps.com/gps-emulator/",
+  "authorName": "KAP Apps",
+  "authorLink": "https://kapapps.com/",
+  "tags": [
+    "testing",
+    "mocking"
+  ]
+}
