@@ -1,0 +1,14 @@
+{
+  "name": "whatishipped",
+  "type": "skill",
+  "description": "A Claude Code skill that recreates an Android app's UI as it ships: every screen, state, component and journey, drawn from its Jetpack Compose or XML views and checked against the app's own screenshots.",
+  "link": "https://github.com/selan-ai/whatishipped/tree/main/skills/whatishipped",
+  "authorName": "selan-ai",
+  "authorLink": "https://github.com/selan-ai",
+  "tags": [
+    "agent-skill",
+    "jetpack-compose",
+    "ui",
+    "design"
+  ]
+}
