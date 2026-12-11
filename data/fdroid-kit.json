@@ -1,0 +1,13 @@
+{
+  "name": "fdroid-kit",
+  "description": "Command-line tool and CI actions to run your own F-Droid repository for apps that are also on Google Play. It publishes the Play-signed APK after checking package name, signer and versionCode, so users can install from F-Droid and update from Play or the other way round. MIT.",
+  "link": "https://github.com/oxisoft/fdroid-kit",
+  "authorName": "OxiSoft",
+  "authorLink": "https://oxisoft.io",
+  "tags": [
+    "command-line",
+    "deployment",
+    "signing",
+    "apk"
+  ]
+}
