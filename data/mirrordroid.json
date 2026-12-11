@@ -1,0 +1,8 @@
+{
+  "name": "MirrorDroid",
+  "description": "Native macOS app that mirrors and controls an Android device over USB or Wi-Fi, built on scrcpy with adb bundled: recording with device audio, drag-and-drop APK install, clipboard sync and several devices at once. Free version with no time limit; Pro is a one-time purchase from $19.",
+  "link": "https://zaynstack.com/apps/mirrordroid/",
+  "authorName": "ZaynStack",
+  "authorLink": "https://zaynstack.com",
+  "tags": ["mirroring", "device", "adb", "screenshot", "video"]
+}
