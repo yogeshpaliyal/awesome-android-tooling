@@ -1,0 +1,14 @@
+{
+  "name": "TestMu Embody",
+  "description": "Hosted MCP server that lets an AI coding agent lease an Android emulator or a real Android phone (also real iPhones, iOS Simulator and macOS) by the minute to install an APK, read the screen, tap, type and read logcat. The device is wiped after each lease. Needs a TestMu AI account.",
+  "link": "https://www.testmuai.com/embody/",
+  "authorName": "TestMu AI",
+  "authorLink": "https://github.com/LambdaTest/embody",
+  "tags": [
+    "testing",
+    "emulator",
+    "device",
+    "automation",
+    "ai"
+  ]
+}
