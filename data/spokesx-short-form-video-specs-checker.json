@@ -1,0 +1,13 @@
+{
+    "name":  "SpokesX Short-Form Video Specs Checker",
+    "description":  "Browser-based 9:16, 1:1, and 16:9 mobile video aspect-ratio, UI safe-zone, and export bitrate checker for validating Google Play promo videos and Android vertical video layouts locally without uploading files. Free with no account required.",
+    "link":  "https://www.spokesx.com/tools/short-form-video-specs-checker",
+    "authorName":  "SpokesX",
+    "authorLink":  "https://www.spokesx.com",
+    "tags":  [
+                 "google-play",
+                 "video",
+                 "ui",
+                 "web"
+             ]
+}
