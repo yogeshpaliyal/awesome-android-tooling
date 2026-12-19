@@ -1,0 +1,14 @@
+{
+  "name": "ADBScope",
+  "description": "Browser-local Rust/WASM diagnostic workbench for Android bugreport.zip, logcat, ANR deadlock cycles, native tombstones (local .so and ProGuard symbolization), zero-Docker BatteryStats, meminfo, and SELinux AVC denials with zero file uploads.",
+  "link": "https://adb.without202.org",
+  "authorName": "ADBScope",
+  "authorLink": "https://adb.without202.org",
+  "tags": [
+    "debugging",
+    "diagnostics",
+    "logging",
+    "bug-reports",
+    "adb"
+  ]
+}
