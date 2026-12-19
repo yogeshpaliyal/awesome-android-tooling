@@ -1,0 +1,14 @@
+{
+  "name": "chill",
+  "description": "Build queue for AI coding agents working on one machine: hooks for Claude Code, Codex, Gemini CLI, Copilot CLI and Antigravity make Gradle builds wait for a free slot so the computer does not overheat, and give each emulator to one build at a time.",
+  "link": "https://github.com/yerass11/chill",
+  "authorName": "yerass11",
+  "authorLink": "https://github.com/yerass11",
+  "tags": [
+    "build",
+    "emulator",
+    "ai",
+    "command-line",
+    "performance"
+  ]
+}
