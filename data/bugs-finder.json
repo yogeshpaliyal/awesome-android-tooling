@@ -1,0 +1,8 @@
+{
+  "name": "Bugs Finder",
+  "description": "Offline command-line and browser checker for a finished APK or AAB. Flags Google Play and AppGallery rejection causes (target SDK, 16 KB page size, foreground service permissions), classes missing from the manifest, and leaked API keys. Nothing is uploaded.",
+  "link": "https://github.com/gamescrusher97/bugs-finder",
+  "authorName": "Games Crusher 97",
+  "authorLink": "https://gamescrusher97.com/",
+  "tags": ["apk", "app-bundle", "command-line", "16kb-page-size", "web"]
+}
