@@ -1,0 +1,8 @@
+{
+  "name": "Play Store Screenshot Checker",
+  "description": "Browser tool that checks screenshots against Google Play size, aspect-ratio and file-size limits, including the 1:1, 4:3 and 10:16 foldable shots required from April 2027. Flags PNG alpha channels and exports a copy without alpha. Images are processed locally.",
+  "link": "https://te2sr.com/tools/play-store-screenshot-checker",
+  "authorName": "TE2SR",
+  "authorLink": "https://te2sr.com",
+  "tags": ["screenshot", "google-play", "aso", "web"]
+}
