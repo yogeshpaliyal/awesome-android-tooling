@@ -1,0 +1,14 @@
+{
+  "name": "WearView",
+  "description": "Browser tool that shows a Wear OS screenshot or a live window, such as the emulator, on 3D models of 21 watches. It overlays safe zones and measures the on-pixel ratio of Always On Display screens.",
+  "link": "https://wristandpocket.dev/wearview/",
+  "authorName": "Wrist & Pocket",
+  "authorLink": "https://github.com/wristandpocket",
+  "tags": [
+    "web",
+    "testing",
+    "preview",
+    "screenshot",
+    "ui"
+  ]
+}
